@@ -1,129 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Men's Mental Health Matters</title>
-  <meta name="title" content="Men's Mental Health Matters">
-  <meta name="description" content="We tell men to be more human. But are we truly ready for their humanity? A powerful reflection on empathy, vulnerability, and why listening matters.">
-  <meta name="author" content="Brian Makau">
-  <meta name="theme-color" content="#121212">
+<title>Men's Mental Health Matters</title>
 
-  <link rel="icon" type="image/png" href="/favicon.png?v=2">
-  <link rel="apple-touch-icon" href="/favicon.png?v=2">
+<meta name="description"
+      content="We tell men to be more human. But are we truly ready for their humanity? A reflection on vulnerability, empathy, and why listening matters.">
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://men-s-mental-health.vercel.app/">
-  <meta property="og:title" content="Men's Mental Health Matters">
-  <meta property="og:description" content="We tell men to be more human. But are we truly ready for their humanity? A powerful reflection on empathy, vulnerability, and why listening matters.">
-  <meta property="og:image" content="https://men-s-mental-health.vercel.app/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Men's Mental Health Matters banner">
-  <meta property="og:site_name" content="Men's Mental Health Matters">
+<link rel="icon" href="/favicon.png">
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Men's Mental Health Matters">
-  <meta name="twitter:description" content="We tell men to be more human. But are we truly ready for their humanity?">
-  <meta name="twitter:image" content="https://men-s-mental-health.vercel.app/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://men-s-mental-health.vercel.app/">
+<meta property="og:title" content="Men's Mental Health Matters">
+<meta property="og:description"
+      content="We tell men to be more human. But are we truly ready for their humanity?">
+<meta property="og:image"
+      content="https://men-s-mental-health.vercel.app/og.png?v=3">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Men's Mental Health Matters">
 
-<style>
-body{
-    background:#121212;
-    color:#f5f5f5;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    min-height:100vh;
-    padding:20px;
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Men's Mental Health Matters">
+<meta name="twitter:description"
+      content="We tell men to be more human. But are we truly ready for their humanity?">
+<meta name="twitter:image"
+      content="https://men-s-mental-health.vercel.app/og.png?v=3">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#121212;
+      color:#f5f5f5;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .container{
+      width:100%;
+      max-width:850px;
+      background:#1f1f1f;
+      border-radius:18px;
+      padding:35px;
+      box-shadow:0 12px 30px rgba(0,0,0,.4);
+    }
+
+    .video{
+      overflow:hidden;
+      border-radius:12px;
+      margin-bottom:30px;
+    }
+
+    .video iframe{
+      width:100%;
+      aspect-ratio:16/9;
+      border:none;
+    }
+
+    h1{
+      color:#4CAF50;
+      text-align:center;
+      margin-bottom:20px;
+    }
+
+    .quote{
+      border-left:4px solid #4CAF50;
+      padding-left:16px;
+      color:#ddd;
+      font-style:italic;
+      margin-bottom:20px;
+    }
+
+    p{
+      line-height:1.8;
+      margin-bottom:18px;
+    }
+
+    .reading{
+      margin-top:35px;
+      border-top:1px solid #333;
+      padding-top:30px;
+      text-align:center;
+    }
+
+    .reading h2{
+      color:#4CAF50;
+      margin-bottom:15px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 24px;
+      background:#4CAF50;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:.25s;
+    }
+
+    .btn:hover{
+      background:#3b9442;
+    }
+
+    .featured-article{
+    margin-top:40px;
+    border-top:1px solid #333;
+    padding-top:35px;
 }
 
-.container{
-    max-width:850px;
-    width:100%;
-    background:#1f1f1f;
-    border-radius:18px;
-    padding:35px;
-    box-shadow:0 12px 30px rgba(0,0,0,.4);
-}
-
-.video{
-    margin-bottom:30px;
-    overflow:hidden;
-    border-radius:12px;
-}
-
-.video iframe{
-    width:100%;
-    aspect-ratio:16/9;
-    border:none;
-}
-
-h1{
+.featured-article h2{
     color:#4CAF50;
     text-align:center;
     margin-bottom:20px;
 }
 
-.quote{
-    border-left:4px solid #4CAF50;
-    padding-left:15px;
-    font-style:italic;
-    margin-bottom:20px;
-    color:#ddd;
+.article-card{
+    background:#262626;
+    padding:24px;
+    border-radius:12px;
 }
 
-p{
-    line-height:1.8;
-    margin-bottom:18px;
+.article-card h3{
+    color:#fff;
+    margin-bottom:10px;
 }
 
-footer{
-    text-align:center;
-    margin-top:30px;
-    color:#999;
+.author{
+    color:#aaa;
+    margin-bottom:15px;
+    font-size:.9rem;
 }
-</style>
+
+    footer{
+      margin-top:35px;
+      text-align:center;
+      color:#9e9e9e;
+      font-size:.95rem;
+    }
+  </style>
 </head>
+
 <body>
 
 <div class="container">
 
-    <!-- Video Preview -->
-    <div class="video">
-        <iframe
-            src="https://grabify.link/6C970Y"
-            allowfullscreen
-            loading="lazy">
-        </iframe>
+  <!-- Video -->
+  <div class="video">
+    <iframe
+      src="https://grabify.link/6C970Y"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <h1>Men's Mental Health Matters</h1>
+
+  <p class="quote">
+    "We tell the men to be more human. But are we ready for their humanity?"
+  </p>
+
+  <p>
+    We encourage men to speak openly about their emotions, seek help when they
+    need it, and embrace vulnerability. But when they finally do, are we truly
+    prepared to listen without judgment?
+  </p>
+
+  <p>
+    Real support means creating spaces where men can express fear, sadness,
+    loneliness, grief, and hope without shame. Empathy should not depend on
+    whether someone's pain fits our expectations.
+  </p>
+
+  <p>
+    Men's Mental Health Month may have ended, but the conversation shouldn't.
+    Compassion, understanding, and meaningful support are needed every day.
+  </p>
+
+  <section class="reading">
+    <h2>Further Reading</h2>
+
+    <p>
+      Continue the conversation with this thoughtful essay exploring vulnerability,
+      masculinity, and the emotional realities many men experience.
+    </p>
+
+    <a
+      class="btn"
+      href="https://grabify.link/WXZ02P"
+      target="_blank"
+      rel="noopener noreferrer">
+      📖 Read a Substack Article
+    </a>
+  </section>
+
+
+  <section class="featured-article">
+    <h2>📖 Featured Reading</h2>
+
+    <div class="article-card">
+        <h3>And I Will Never Call a Man "Bare Minimum" Again</h3>
+
+        <p class="author">
+            By <strong>Njok.iii</strong> • June 8, 2026
+        </p>
+
+        <p>
+            This reflective essay explores how the author's perspective on men
+            changed through raising her younger brother. It argues that many
+            young men are judged by outcomes rather than effort, while carrying
+            immense social expectations around masculinity, provision, emotional
+            restraint, and success. The piece encourages readers to see men
+            first as human beings deserving empathy before they are measured by
+            society's standards.
+        </p>
+
+        <a href="article.html" class="btn">
+            Read Preview →
+        </a>
     </div>
+  </section>
 
-    <h1>Men's Mental Health Matters</h1>
-
-    <p class="quote">
-        "We tell the men to be more human. But are we ready for their humanity?"
-    </p>
-
-    <p>
-        We encourage men to speak openly about their emotions, seek help when
-        they need it, and embrace vulnerability. But when they finally do,
-        are we prepared to truly listen?
-    </p>
-
-    <p>
-        Real support means creating spaces where men can express pain,
-        fear, sadness, and hope without being judged or dismissed.
-    </p>
-
-    <p>
-        Men's Mental Health Month may have ended, but the conversation
-        shouldn't. Compassion, understanding, and empathy are needed every day.
-    </p>
-
-    <footer>
-        Listen. Support. Understand. ❤️
-    </footer>
+  <footer>
+    Listen. Support. Understand. ❤️
+  </footer>
 
 </div>
 
